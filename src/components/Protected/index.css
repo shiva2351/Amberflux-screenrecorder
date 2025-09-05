@@ -1,0 +1,31 @@
+.entry-page{
+    width:99vw;
+    height: 99vh;
+    border:2px solid blue;
+}
+
+.entry-ul{
+    border:2px solid red;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.entry-ul-2{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0;
+    margin:0;
+}
+
+.entry-task{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin:0;
+    
+    width: 100%;
+}

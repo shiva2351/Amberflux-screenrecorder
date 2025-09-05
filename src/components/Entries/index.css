@@ -1,0 +1,43 @@
+.entry-page{
+    width:99vw;
+    height: 99vh;
+    border:2px solid gold;
+}
+
+.entry-ul{
+    border:2px solid black;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+}
+.entry-ul-logs{
+     border:2px solid red;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+}
+.entry-ul-2{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    margin:0;
+    height: 60%;
+    border:2px solid blue;
+
+}
+
+.entry-task{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    margin:0;
+    
+    width: 100%;
+}

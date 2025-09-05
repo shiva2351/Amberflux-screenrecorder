@@ -1,0 +1,20 @@
+
+
+.header-card{
+    width:100%;
+    background-color: lightblue;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.header-list{
+  list-style-type: none;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 9px;
+  width: 100%;
+}
